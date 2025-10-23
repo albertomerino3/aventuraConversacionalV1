@@ -120,6 +120,54 @@ public class AventuraConversacionalV1 {
                         + "!! HAS SALIDO AL PASILLO !!");
                 System.out.println(panelPasillo);
                 opcionPasillo = sc.nextLine();
+                
+                if (opcionPasillo.equals("izquierda")){
+                    System.out.println("!! Genial llegaste a la zona DESCANSO !!"
+                            + "Encuentras una carta en un libro...");
+                    System.out.println(panelDescanso);
+                    opcionDescanso = sc.nextInt();
+                    
+                    if (opcionCarta == 1){
+                        System.out.println("    __________________   __________________\n" +
+                                        ".-/|                  \\ /                  |\\-.\n" +
+                                        "||||                   |                   ||||\n" +
+                                        "||||                   |       ~~*~~       ||||\n" +
+                                        "||||    --==*==--      |   SI QUIERES      ||||\n" +
+                                        "||||    TE QUEDASTE    |    SALIR...       ||||\n" +
+                                        "||||                   |                   ||||\n" +
+                                        "||||        DORMIDO... |     --==*==--     ||||\n" +
+                                        "||||                   |                   ||||\n" +
+                                        "||||                   |     SIGUE         ||||\n" +
+                                        "||||                   |    EL PASILLO...  ||||\n" +
+                                        "||||                   |                   ||||\n" +
+                                        "||||__________________ | __________________||||\n" +
+                                        "||/===================\\|/===================\\||\n" +
+                                        "`--------------------~___~-------------------''");
+                        System.out.println(panelCarta);
+                        opcionFinal = sc.nextInt();
+                        
+                        if (opcionFinal == 2){
+                            System.out.println("Genial, te has encontrado a REDU en su despacho... "
+                                    + "Te ha dado una colleja y te ha dicho buenas noches.");
+                        }
+                        else {
+                            System.out.println("Estás perezoso, a un paso solamente... Fin del juego.");
+                        }
+
+                    }
+                    else {
+                        System.out.println("¿no te gusta leer?...Fin del juego"); //opcionCarta derecha
+                    }
+                    
+                    
+                }
+                else{
+                    System.out.println("Está cerrada, debes volver a PASILLO"); //opcionPasillo2
+                }
+            }
+                   
+                
+                
                 break;
             
             case 5 :
@@ -131,5 +179,5 @@ public class AventuraConversacionalV1 {
         }
             
     }
-}
+
    
